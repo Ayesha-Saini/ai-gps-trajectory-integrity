@@ -1,0 +1,4 @@
+Fault_Type,Detected,Missed,Recall_Percent
+Jump,340,330,50.75
+Drift,179,491,26.72
+Freeze,169,501,25.22

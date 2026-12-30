@@ -1,0 +1,14 @@
+Metric,Value
+Accuracy,0.9569483458177278
+Fault Precision,0.3382526564344746
+Fault Recall,0.3453887884267631
+Fault F1 Score,0.3417834774828512
+ROC-AUC,0.6131111914322059
+False Positives,1121.0
+False Negatives,1086.0
+True Positives,573.0
+True Negatives,48484.0
+False Alarms Per Hour,3.039
+Jump Recall,0.5081374321880651
+Drift Recall,0.3037974683544304
+Freeze Recall,0.22423146473779385
